@@ -33,6 +33,10 @@ Full list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=WL
 - Islam, K., Hussain, M. A., Asad, S. M., & **Monim, R. M.** (2025). Enhancing cybersecurity with adversarial defense: A multi-domain machine learning perspective. *Well Testing Journal*, 34(S4), 236–260. [Article](https://welltestingjournal.com/index.php/WT/article/view/260) *(Corresponding author)*
 - Asad, S. M., Hussain, M. A., **Monim, R. M.**, & Islam, K. (2022). Application of machine learning for early disease diagnosis in healthcare. *Cuestiones de Fisioterapia*, 51(3), 332–355.
 
+#### ✍️ Writing
+
+- [The AI that aced the test may fail at your hospital](https://medium.com/@muntasirmonimraiyan133/the-ai-that-aced-the-test-may-fail-at-your-hospital-52941e3db599) (Medium, December 2026). Why brain-tumor MRI classifiers that score above 95% on public benchmarks still need external validation, honest explanations and calibrated confidence before clinical use.
+
 #### 🛠️ Toolbox
 
 `Python` · `PyTorch` · `scikit-learn` · `pandas` · `SHAP` · `FAISS` · `SQL / PL-SQL` · `R` · `Oracle` · `Power BI` · `Tableau`
